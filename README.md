@@ -1,3 +1,5 @@
+> **Archived personal fork — November 2026. Unmerged source/sync experiments are parked in [PR #14](https://github.com/AndreKurait/opensearch-agent-skills/pull/14) and [PR #16](https://github.com/AndreKurait/opensearch-agent-skills/pull/16), with their branches preserved. Use [opensearch-project/opensearch-agent-skills](https://github.com/opensearch-project/opensearch-agent-skills) for current development.**
+
 # OpenSearch Agent Skills
 
 A collection of [Agent Skills](https://agentskills.io/specification) for building search applications and analyzing observability data with OpenSearch. Works with Claude Code, Cursor, Kiro, and any agent that supports the Agent Skills standard.
